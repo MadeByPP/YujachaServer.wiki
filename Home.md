@@ -1,1 +1,1 @@
-Welcome to the yujachaserver wiki!
+# 규칙
