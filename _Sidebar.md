@@ -1,1 +1,1 @@
-#규칙
+[규칙](https://github.com/MadeByPP/yujachaserver/wiki#%EA%B7%9C%EC%B9%99)
