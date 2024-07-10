@@ -1,6 +1,6 @@
 # Table of contents
 1. [유자차 서버](Home)
-2. [규칙](Getting-started)
+2. [규칙](규칙)
    * [Setup permission](Getting-started#first-startuppermissions)
    * [Step-By-Step](Getting-started#step-by-step-walkthrough)
    * [Dependencies](Getting-started#dependencies)
