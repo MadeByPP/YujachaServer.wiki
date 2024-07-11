@@ -1,7 +1,7 @@
 # Table of contents
 1. [유자차서버](Home)
 2. [규칙](규칙)
-   * [Setup permission](Getting-started#first-startuppermissions)
+   * [서비스 전반의 규칙](규칙#G1-서비스-전반의-규칙)
    * [Step-By-Step](Getting-started#step-by-step-walkthrough)
    * [Dependencies](Getting-started#dependencies)
    * [Managing Regions](Getting-started#managing-your-regions)
