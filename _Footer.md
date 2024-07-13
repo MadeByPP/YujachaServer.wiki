@@ -1,2 +1,2 @@
 
- [:house:](Home) | [:arrow_right: Discord ](https://discord.gg/gQRXVp6z8Y)
+ [:house:](Home) | [:arrow_right: discord ](https://discord.gg/gQRXVp6z8Y)
