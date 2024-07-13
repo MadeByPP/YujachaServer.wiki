@@ -7,6 +7,6 @@
 디스코드의 모든 정보는 곧 이곳에 통합되며 소통에 필요하거나 다른 이유에 의해 실시간 업데이트가 필요한 채널만 남겨두고 모두 제거하여 소통 창구로 쓰일 예정이다.
 
 # 어드민 명단
-![어드총괄](https://dcbadge.limes.pink/api/shield/386412875024957453)
-![유챠](https://dcbadge.limes.pink/api/shield/389772025897549825)
+[![어드총괄](https://dcbadge.limes.pink/api/shield/386412875024957453)](https://discord.gg/gQRXVp6z8Y)
+[![유챠](https://dcbadge.limes.pink/api/shield/389772025897549825)](https://discord.gg/gQRXVp6z8Y)
 # 방향성
