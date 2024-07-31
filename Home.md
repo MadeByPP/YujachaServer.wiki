@@ -14,5 +14,5 @@
 [![어드총괄](https://dcbadge.limes.pink/api/shield/386412875024957453)](https://discord.gg/gQRXVp6z8Y)
 [![유챠](https://dcbadge.limes.pink/api/shield/389772025897549825)](https://discord.gg/gQRXVp6z8Y)
 # 방향성
-지속 가능한 서버
+지속 가능한 서버. 
 구독성 비즈니스 모델을 통해 서버의 수입원을 확보하고 서버를 유지.
